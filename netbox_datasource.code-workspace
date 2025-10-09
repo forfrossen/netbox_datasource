@@ -1,0 +1,12 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "yaml.schemas": {
+      "./schemas/service.json": "*.svc.yaml"
+    }
+  }
+}

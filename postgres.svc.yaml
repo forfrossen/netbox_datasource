@@ -1,0 +1,4 @@
+name: PostgreSQL
+version: "15"
+ports:
+  tcp: [5432]

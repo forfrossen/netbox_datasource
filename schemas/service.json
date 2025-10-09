@@ -1,0 +1,38 @@
+{
+  "description": "A recipe for Sourcehut CI service. For details, see https://man.sr.ht/builds.sr.ht/manifest.md.",
+  "properties": {
+    "name": {
+      "description": "Name of the service.",
+      "type": "string",
+      "examples": ["Webserver", "PostgreSQL", "Redis", "NetBox"]
+    },
+    "version": {
+      "description": "Version to use.",
+      "type": "string",
+      "examples": ["1.0", "2.3.4", "latest"]
+    },
+    "ports": {
+      "description": "List of ports that the service exposes.",
+      "tcp": {
+        "type": "array",
+        "optional": true,
+        "items": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535
+        },
+        "examples": [[80, 443], [5432], [6379]]
+      },
+      "udp": {
+        "type": "array",
+        "optional": true,
+        "items": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535
+        },
+        "examples": [[53], [123]]
+      }
+    }
+  }
+}

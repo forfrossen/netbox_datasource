@@ -1,0 +1,87 @@
+app_config:
+  pbs_server:
+    port: 8007
+
+  postgresql:
+    server: "postgresql"
+    port: 5432
+
+  redis:
+    server: "redis01-app"
+    port: 6379
+
+  heimdall_server:
+    port: 7990
+
+  netbox_server:
+    port: 80
+
+  netbox_server_https:
+    port: 443
+
+  linkwarden_server:
+    port: 3000
+
+  node_exporter:
+    port: 9100
+    version: "1.9.1"
+
+  grafana_server:
+    port: 3000
+
+  graylog_receiver:
+    port: 5044
+
+  graylog_server:
+    port: 9000
+
+  prometheus_server:
+    port: 9090
+
+  prometheus_alertmanager:
+    port: 9093
+
+  pihole:
+    port: 443
+
+  webmin_manual:
+    port: 10000
+
+  webmin_turnkey:
+    port: 12321
+
+  mqtt_broker:
+    port: 1883
+
+  ytdlp_web:
+    port: 3033
+
+  zigbee2mqtt:
+    port: 8080
+
+  homepage_server:
+    port: 3000
+
+  http_server:
+    port: 80
+
+  https_server:
+    port: 443
+
+  mealie_server:
+    port: 9000
+
+  proxmox_ve_web:
+    port: 8006
+
+  proxmox_ve_heartbeat:
+    port: 6804
+
+  ollama_server:
+    port: 11434
+
+  open_webui_server:
+    port: 8080
+
+  vaultwarden_server:
+    port: 8000
